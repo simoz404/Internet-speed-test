@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Internet Speed Test Badge (Real Time)",
+  "version": "1.0.0",
+  "description": "Live Internet Speed badge + popup speed test that measures your current download throughput.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Internet Speed",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://speed.cloudflare.com/*"
+  ]
+}
